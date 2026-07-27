@@ -1,0 +1,10 @@
+{
+  "request_id": "req_doc_summary_01",
+  "resolution_status": "RESOLVED",
+  "selected_route_id": "installed_summary_skill",
+  "selection_reason": "selected first eligible route in order: installed_skill",
+  "adapter_required": false,
+  "review_only": true,
+  "execution_allowed": false,
+  "human_approval_state": null
+}

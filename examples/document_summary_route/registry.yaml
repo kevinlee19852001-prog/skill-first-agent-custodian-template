@@ -1,0 +1,45 @@
+platform_document_summary:
+  capability: document_summary
+  route_type: platform_capability
+  provider_label: generic
+  entrypoint: builtin.document_summary
+  authority_level: review_only
+  review_only: true
+  enabled: false
+  constraints: []
+installed_summary_skill:
+  capability: document_summary
+  route_type: installed_skill
+  provider_label: generic
+  entrypoint: skill.document_summary
+  authority_level: review_only
+  review_only: true
+  enabled: true
+  constraints: []
+native_text_tool:
+  capability: document_summary
+  route_type: native_agent_tool
+  provider_label: generic
+  entrypoint: tool.text_summarizer
+  authority_level: review_only
+  review_only: true
+  enabled: true
+  constraints: []
+legacy_summary_route:
+  capability: document_summary
+  route_type: compatibility_route
+  provider_label: generic
+  entrypoint: legacy.summarizer
+  authority_level: review_only
+  review_only: true
+  enabled: false
+  constraints: [explicit_compatibility_required]
+minimal_adapter:
+  capability: document_summary
+  route_type: minimal_adapter
+  provider_label: generic
+  entrypoint: decision_record_only
+  authority_level: review_only
+  review_only: true
+  enabled: true
+  constraints: []
