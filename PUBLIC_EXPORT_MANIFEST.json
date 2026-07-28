@@ -1,0 +1,194 @@
+{
+    "manifest_version":  1,
+    "project":  "skill-first-agent-custodian-template",
+    "license":  "MIT",
+    "expected_artifacts":  [
+                               "docs/architecture.md",
+                               "docs/capability-resolution.md",
+                               "docs/human-authority.md",
+                               "docs/minimal-adapter-boundary.md",
+                               "docs/provider-neutrality.md",
+                               "examples/document_summary_route/expected_resolution.json",
+                               "examples/document_summary_route/registry.yaml",
+                               "examples/document_summary_route/request.yaml",
+                               "examples/document_summary_route/run_demo.py",
+                               "LICENSE",
+                               "pyproject.toml",
+                               "README.md",
+                               "schemas/adapter_decision.schema.json",
+                               "schemas/capability_registry.schema.json",
+                               "schemas/capability_request.schema.json",
+                               "schemas/forbidden_action_policy.schema.json",
+                               "schemas/human_review_state.schema.json",
+                               "schemas/route_resolution.schema.json",
+                               "src/skill_first_custodian/__init__.py",
+                               "src/skill_first_custodian/loader.py",
+                               "src/skill_first_custodian/policy.py",
+                               "src/skill_first_custodian/resolver.py",
+                               "src/skill_first_custodian/validator.py",
+                               "templates/ADAPTER_DECISION_TEMPLATE.yaml",
+                               "templates/CAPABILITY_REGISTRY_TEMPLATE.yaml",
+                               "templates/CAPABILITY_REQUEST_TEMPLATE.yaml",
+                               "templates/HUMAN_REVIEW_STATE_TEMPLATE.yaml",
+                               "tests/__init__.py",
+                               "tests/run_suite.py",
+                               "tests/test_adapter_boundary.py",
+                               "tests/test_forbidden_actions.py",
+                               "tests/test_human_review_state.py",
+                               "tests/test_provider_neutrality.py",
+                               "tests/test_registry_schema.py",
+                               "tests/test_request_schema.py",
+                               "tests/test_resolution_order.py",
+                               "tests/test_safe_demo.py"
+                           ],
+    "public_files":  [
+                         {
+                             "path":  "docs/architecture.md",
+                             "sha256":  "3b1fd690059d1c6bc3034cb24c23d68ea3f6ce9b63b465900f29bd3a4a9b221c"
+                         },
+                         {
+                             "path":  "docs/capability-resolution.md",
+                             "sha256":  "0a075a5cc861298024522cdfb4a192afbcf9e0e0ff933e406ffbfdd02d2dcfd6"
+                         },
+                         {
+                             "path":  "docs/human-authority.md",
+                             "sha256":  "8c92f1dd424586254e19872646e9c1f6d514b47a830373df0e638f43b3f7efd3"
+                         },
+                         {
+                             "path":  "docs/minimal-adapter-boundary.md",
+                             "sha256":  "fd9f7caaded258c1a35caafbda48ef58a73473461126999d4ff8c0bf4d957ad0"
+                         },
+                         {
+                             "path":  "docs/provider-neutrality.md",
+                             "sha256":  "0a47f21c56c886873954188898501f616585b07fe6c4f1390568e5bcafcc9a6f"
+                         },
+                         {
+                             "path":  "examples/document_summary_route/expected_resolution.json",
+                             "sha256":  "fd07731ffaae71ba9ef71a73dc2a56caab8b655f5fa9dea59763aa743f4abeb3"
+                         },
+                         {
+                             "path":  "examples/document_summary_route/registry.yaml",
+                             "sha256":  "3134ed2f61193b979304216c486d442429cf2eb5c6080500c859c62bfc7fa932"
+                         },
+                         {
+                             "path":  "examples/document_summary_route/request.yaml",
+                             "sha256":  "d3be922bea482f2f534e25fc1f197b773347544260bf7f1e5da3af74693a2d35"
+                         },
+                         {
+                             "path":  "examples/document_summary_route/run_demo.py",
+                             "sha256":  "17fda8cf589b42e4be000a1537b7960e46b2f1a83405f07fd50884a2a1c28b1f"
+                         },
+                         {
+                             "path":  "LICENSE",
+                             "sha256":  "267f7a2e19dfa9df99af774520985a0e521925293ea5b7e767ab06969d06bf91"
+                         },
+                         {
+                             "path":  "pyproject.toml",
+                             "sha256":  "f4edc41338636c4c35c48b5eca82978555afaedd0c35e4cd91f0032709004c42"
+                         },
+                         {
+                             "path":  "README.md",
+                             "sha256":  "49246251ce67941ba311e41cc85b15bfaa69d334d5dc2e1292776f2f54f76365"
+                         },
+                         {
+                             "path":  "schemas/adapter_decision.schema.json",
+                             "sha256":  "2172039c6c1d4b51da506665877267c35dbbadcc6fce8f51fcb561018ad38e72"
+                         },
+                         {
+                             "path":  "schemas/capability_registry.schema.json",
+                             "sha256":  "8f39356d14d84c482ddf6f2c0403b0ad03c5a97dab035e576f94d0013c7e6656"
+                         },
+                         {
+                             "path":  "schemas/capability_request.schema.json",
+                             "sha256":  "ba76c541a5b4793269d46d7a3db9db8bd46504446ae29672346e87e18edf740f"
+                         },
+                         {
+                             "path":  "schemas/forbidden_action_policy.schema.json",
+                             "sha256":  "760a362203711729cb091e5246ad04f4ad4ffe2564bddfb1b0812627fddd19d8"
+                         },
+                         {
+                             "path":  "schemas/human_review_state.schema.json",
+                             "sha256":  "f925fce0c6e6ad202f85e9f0eac135fd3743be600246f07f0e521fc5d126bd2b"
+                         },
+                         {
+                             "path":  "schemas/route_resolution.schema.json",
+                             "sha256":  "54949c33deb1561cdfc78d0fda90acf5ff49fe0522b0eaaf507c22d35684002c"
+                         },
+                         {
+                             "path":  "src/skill_first_custodian/__init__.py",
+                             "sha256":  "6ba8c97f14d120584d71ac33f61d0345b2c7bb2a26c81b70c688d39d6b033442"
+                         },
+                         {
+                             "path":  "src/skill_first_custodian/loader.py",
+                             "sha256":  "14dbf7265d423e7adb9e13a8a61ee3ab867660b2ff7e4eafd0e3423fc340cb83"
+                         },
+                         {
+                             "path":  "src/skill_first_custodian/policy.py",
+                             "sha256":  "a64fe8c9ea213e0a72f6398bc1283e561df316f3ee4c8c357f0a67f007ccaf1d"
+                         },
+                         {
+                             "path":  "src/skill_first_custodian/resolver.py",
+                             "sha256":  "5e9cd03e8041ce5ef379774596c20480c602044224e46dbe81342cb6b33628cd"
+                         },
+                         {
+                             "path":  "src/skill_first_custodian/validator.py",
+                             "sha256":  "d74bef4a8122107bc414eedbf6e8bc9753b837366b0d061079d6a75f3005e5cc"
+                         },
+                         {
+                             "path":  "templates/ADAPTER_DECISION_TEMPLATE.yaml",
+                             "sha256":  "bcac3314b4b8ec2f99ed21841b3d7580033f11d85fa5c2548304cb53ad84bf03"
+                         },
+                         {
+                             "path":  "templates/CAPABILITY_REGISTRY_TEMPLATE.yaml",
+                             "sha256":  "2fcb87c077b408f791b8b8fe7d366732f3b0db60eaad30013f28d7d38dbe2188"
+                         },
+                         {
+                             "path":  "templates/CAPABILITY_REQUEST_TEMPLATE.yaml",
+                             "sha256":  "5dc502b2c82a5eea489e3522ecebe0e570399961f59bbc83b7f9eaf92bf8e52a"
+                         },
+                         {
+                             "path":  "templates/HUMAN_REVIEW_STATE_TEMPLATE.yaml",
+                             "sha256":  "afef7950f69013c4bf8db0719eb35331f5c4c53a63644d982788d353cd4cedbb"
+                         },
+                         {
+                             "path":  "tests/__init__.py",
+                             "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                         },
+                         {
+                             "path":  "tests/run_suite.py",
+                             "sha256":  "f242bc3b571834f9623471d08c925eb3c55fd1af768baf4ddf09e850eb0f0df1"
+                         },
+                         {
+                             "path":  "tests/test_adapter_boundary.py",
+                             "sha256":  "7665455865fff21797749f8752e38f21cf9348ac08dfe51fd7e23aa2871a55e9"
+                         },
+                         {
+                             "path":  "tests/test_forbidden_actions.py",
+                             "sha256":  "a3ea516ef985ff89048caa71683e1e0a4495652e25c3ec1b03197945fe686500"
+                         },
+                         {
+                             "path":  "tests/test_human_review_state.py",
+                             "sha256":  "545a5ab5e6e3598e9b4e7c9812325d80672046c0e9fc98b09057ab3cdfacbf27"
+                         },
+                         {
+                             "path":  "tests/test_provider_neutrality.py",
+                             "sha256":  "791b9ea1fb2b60f7bc61f76c52da0dd2d1a91456e9d882e1a855506ae90a63ae"
+                         },
+                         {
+                             "path":  "tests/test_registry_schema.py",
+                             "sha256":  "1eb05cecf2e539f0f5c50d15b000c562e0db45bfdd5333bfc1207680d8e14d39"
+                         },
+                         {
+                             "path":  "tests/test_request_schema.py",
+                             "sha256":  "3453cfe0c0de88e4e151f98cfd6418071d522f237461ea26ce4401f2a1c70806"
+                         },
+                         {
+                             "path":  "tests/test_resolution_order.py",
+                             "sha256":  "7f2d724e00562ad83c97c1861ac752d4e073f176b45e2ceceac9dcea86ea75ee"
+                         },
+                         {
+                             "path":  "tests/test_safe_demo.py",
+                             "sha256":  "2d4ae637dbf824285e94ff25ea76203934d9e8ecaf8f9404cc396af884a5ea26"
+                         }
+                     ]
+}

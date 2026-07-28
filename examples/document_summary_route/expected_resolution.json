@@ -1,0 +1,10 @@
+{
+  "adapter_required": false,
+  "execution_allowed": false,
+  "human_approval_state": null,
+  "request_id": "req_doc_summary_01",
+  "resolution_status": "RESOLVED",
+  "review_only": true,
+  "selected_route_id": "installed_summary_skill",
+  "selection_reason": "selected first eligible route in order: installed_skill"
+}

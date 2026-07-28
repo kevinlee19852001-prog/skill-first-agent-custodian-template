@@ -1,0 +1,10 @@
+review_id: <review_id>
+subject_type: <subject_type>
+subject_id: <subject_id>
+state: PENDING_REVIEW
+reviewed_by: <reviewed_by>
+reviewed_at: <reviewed_at>
+notes: <notes>
+execution_allowed: false
+side_effect_triggered: false
+review_only: true
