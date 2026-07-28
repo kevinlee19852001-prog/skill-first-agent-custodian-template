@@ -1,0 +1,49 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "route_resolution",
+  "type": "object",
+  "required": [
+    "resolution_status",
+    "selected_route_id",
+    "selection_reason",
+    "evaluated_routes",
+    "adapter_required",
+    "review_only",
+    "execution_allowed"
+  ],
+  "properties": {
+    "resolution_status": {
+      "type": "string"
+    },
+    "selected_route_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "selection_reason": {
+      "type": "string"
+    },
+    "evaluated_routes": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "adapter_required": {
+      "type": "boolean"
+    },
+    "review_only": {
+      "type": "boolean"
+    },
+    "execution_allowed": {
+      "type": "boolean"
+    },
+    "human_approval_state": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}

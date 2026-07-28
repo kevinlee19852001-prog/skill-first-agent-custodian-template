@@ -1,0 +1,7 @@
+request_id: <request_id>
+request_type: <request_type>
+required_capabilities: []
+preferred_output: json
+data_sensitivity: public
+external_side_effects_requested: false
+human_approval_required: false

@@ -1,0 +1,8 @@
+request_id: req_doc_summary_01
+request_type: generic_document_summary
+required_capabilities:
+  - document_summary
+preferred_output: json
+data_sensitivity: public
+external_side_effects_requested: false
+human_approval_required: false

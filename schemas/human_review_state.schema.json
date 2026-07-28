@@ -1,0 +1,57 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "human_review_state",
+  "type": "object",
+  "required": [
+    "review_id",
+    "subject_type",
+    "subject_id",
+    "state",
+    "reviewed_by",
+    "reviewed_at",
+    "notes",
+    "execution_allowed",
+    "side_effect_triggered",
+    "review_only"
+  ],
+  "properties": {
+    "review_id": {
+      "type": "string"
+    },
+    "subject_type": {
+      "type": "string"
+    },
+    "subject_id": {
+      "type": "string"
+    },
+    "state": {
+      "type": "string",
+      "enum": [
+        "PENDING_REVIEW",
+        "REVIEWED",
+        "DEFERRED",
+        "REJECTED",
+        "ACKNOWLEDGED",
+        "MANUAL_DECISION_REQUIRED"
+      ]
+    },
+    "reviewed_by": {
+      "type": "string"
+    },
+    "reviewed_at": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "execution_allowed": {
+      "type": "boolean"
+    },
+    "side_effect_triggered": {
+      "type": "boolean"
+    },
+    "review_only": {
+      "type": "boolean"
+    }
+  }
+}

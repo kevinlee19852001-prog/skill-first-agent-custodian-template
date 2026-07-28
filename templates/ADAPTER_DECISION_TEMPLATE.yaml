@@ -1,0 +1,9 @@
+adapter_request_id: <adapter_request_id>
+missing_capability: <missing_capability>
+why_existing_routes_failed: []
+proposed_input_contract: {}
+proposed_output_contract: {}
+allowed_mutation: []
+forbidden_actions: []
+review_only: true
+human_approval_state: PENDING_REVIEW
