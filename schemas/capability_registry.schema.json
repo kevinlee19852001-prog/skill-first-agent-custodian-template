@@ -1,0 +1,58 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "capability_registry",
+  "type": "object",
+  "additionalProperties": {
+    "type": "object",
+    "required": [
+      "capability",
+      "route_type",
+      "provider_label",
+      "entrypoint",
+      "authority_level",
+      "review_only",
+      "enabled",
+      "constraints"
+    ],
+    "properties": {
+      "capability": {
+        "type": "string"
+      },
+      "route_type": {
+        "type": "string",
+        "enum": [
+          "platform_capability",
+          "installed_skill",
+          "native_agent_tool",
+          "compatibility_route",
+          "minimal_adapter"
+        ]
+      },
+      "provider_label": {
+        "type": "string"
+      },
+      "entrypoint": {
+        "type": "string"
+      },
+      "authority_level": {
+        "type": "string",
+        "enum": [
+          "review_only",
+          "execution_allowed"
+        ]
+      },
+      "review_only": {
+        "type": "boolean"
+      },
+      "enabled": {
+        "type": "boolean"
+      },
+      "constraints": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

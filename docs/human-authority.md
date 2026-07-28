@@ -1,0 +1,3 @@
+# Human Authority
+States: PENDING_REVIEW, REVIEWED, DEFERRED, REJECTED, ACKNOWLEDGED, MANUAL_DECISION_REQUIRED.
+REVIEWED does not grant execution permission.

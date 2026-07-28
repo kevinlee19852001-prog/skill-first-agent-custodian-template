@@ -1,0 +1,9 @@
+route_id: <route_id>
+capability: <capability>
+route_type: <route_type>
+provider_label: generic
+entrypoint: <entrypoint>
+authority_level: review_only
+review_only: true
+enabled: true
+constraints: []

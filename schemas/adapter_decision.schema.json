@@ -1,0 +1,54 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "adapter_decision",
+  "type": "object",
+  "required": [
+    "adapter_request_id",
+    "missing_capability",
+    "why_existing_routes_failed",
+    "proposed_input_contract",
+    "proposed_output_contract",
+    "allowed_mutation",
+    "forbidden_actions",
+    "review_only",
+    "human_approval_state"
+  ],
+  "properties": {
+    "adapter_request_id": {
+      "type": "string"
+    },
+    "missing_capability": {
+      "type": "string"
+    },
+    "why_existing_routes_failed": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "proposed_input_contract": {
+      "type": "object"
+    },
+    "proposed_output_contract": {
+      "type": "object"
+    },
+    "allowed_mutation": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "forbidden_actions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "review_only": {
+      "type": "boolean"
+    },
+    "human_approval_state": {
+      "type": "string"
+    }
+  }
+}
